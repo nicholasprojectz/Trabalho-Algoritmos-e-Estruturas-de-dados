@@ -1,4 +1,5 @@
 Sistema de Gerenciamento de Vídeos e Sessões
+
 Este é um projeto desenvolvido em C que simula um sistema de catálogo de vídeos organizados por categorias, além de gerenciar duas filas de exibição (Sessões) independentes. O projeto tem um forte foco no uso eficiente de estruturas de dados e no gerenciamento seguro de memória dinâmica.
 
 Estruturas de Dados Utilizadas
